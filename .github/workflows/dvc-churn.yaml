@@ -35,9 +35,9 @@ jobs:
         run: |
           echo '${{ secrets.GDRIVE_CREDENTIALS_JSON }}' > gdrive_user_credentials.json
 
-          dvc remote modify --local new_gdrive gdrive_user_credentials_file gdrive_user_credentials.json
-          dvc remote modify --local new_gdrive gdrive_client_id "${{ secrets.GDRIVE_CLIENT_ID }}"
-          dvc remote modify --local new_gdrive gdrive_client_secret "${{ secrets.GDRIVE_CLIENT_SECRET }}"
+          dvc remote modify new_gdrive --local gdrive_user_credentials_file gdrive_user_credentials.json
+          dvc remote modify new_gdrive --local gdrive_client_id "${{ secrets.GDRIVE_CLIENT_ID }}"
+          dvc remote modify new_gdrive --local gdrive_client_secret "${{ secrets.GDRIVE_CLIENT_SECRET }}"
 
           dvc remote list
           dvc config --local
