@@ -1,4 +1,4 @@
 [core]
     remote = new_gdrive
-[remote "new_gdrive"]
+['remote "new_gdrive"']
     url = gdrive://1tZGPjlGSz4FJmiddIvcArVYni6Dcfuzi
